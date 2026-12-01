@@ -7,13 +7,14 @@ import com.driuft.androidkotlindebugging.R
 
 class FavoriteNumber : AppCompatActivity() {
 
-    private val favoriteNumber: TextView get() = findViewById(R.id.favorite_number)
+    private val favoriteNumber: TextView
+        get() = findViewById(R.id.favorite_number)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_favorite_number)
 
-        val number: Int = null!!
-        favoriteNumber.text = "$number"
+        val number: Int? = null
+        favoriteNumber.text = number?.toString() ?: "null"
     }
 }

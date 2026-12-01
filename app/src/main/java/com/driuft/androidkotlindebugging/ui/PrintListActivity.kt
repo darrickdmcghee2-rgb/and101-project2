@@ -1,3 +1,4 @@
+
 package com.driuft.androidkotlindebugging.ui
 
 import android.os.Bundle
@@ -7,8 +8,10 @@ import com.driuft.androidkotlindebugging.R
 
 class PrintListActivity : AppCompatActivity() {
 
-    private val wordList: TextView get() = findViewById(R.id.word_list)
-    private var words = listOf(
+    private val wordList: TextView
+        get() = findViewById(R.id.word_list)
+
+    private val words = listOf(
         "this",
         "is",
         "your",
@@ -26,9 +29,11 @@ class PrintListActivity : AppCompatActivity() {
 
     private fun combinedWords(): String {
         var combined = ""
-        for (idx in 0 until words.size + 1) {
+
+        for (idx in 0 until words.size) {
             combined += "${words[idx]}\n"
         }
+
         return combined
     }
 }
