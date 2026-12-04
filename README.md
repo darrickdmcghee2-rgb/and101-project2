@@ -9,10 +9,15 @@ so that each button performs its expected function.
 Features
 
 1.Hello World: Displays Hello World when selected.
+
 2.Number Sum: Calculates and displays 2 + 2 = 4.
+
 3.Current Day: Displays the current day of the month.
+
 4.Random Color: Changes the background color when the screen is clicked, excluding white.
+
 5.Print List: Displays the words "this is your standard immutable list," one word per line.
+
 6.Favorite Number: Displays a favorite number or null.
 
 Technologies Used
