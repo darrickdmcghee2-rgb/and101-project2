@@ -21,6 +21,7 @@ Features
 6. Favorite Number: Displays a favorite number or null.
 
 Technologies Used
+
 -Kotlin
 
 -Android Studio
