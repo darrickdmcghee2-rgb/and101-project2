@@ -29,9 +29,11 @@ Technologies Used
 
 -Android SDK
 
+
 Project Requirements
 
 The application includes six working activities accessible from the main screen.
+
 Each activity was tested to verify its expected behavior.
 
 Author
